@@ -434,6 +434,14 @@ raw_html(
         <p class="aff">Assistant Professor of Medicine and Genetics, University of Pennsylvania<br>Staff Cardiologist, Philadelphia VA Medical Center</p>
       </div>
     </div>
+    <div class="person">
+      <img src="assets/matt-lollar.jpg" alt="Portrait of Matt Lollar, PhD">
+      <div>
+        <p class="pn">Matt Lollar, PhD</p>
+        <p class="pr">Bioinformatician</p>
+      </div>
+      <p class="bio">Matt received his PhD in genetics from the University of Wisconsin&ndash;Madison in 2024, where he studied population genetics and evolutionary biology and developed methods to identify epistatic incompatibilities. He also holds bachelor&rsquo;s and master&rsquo;s degrees from the University of Alabama. Before joining the lab, he worked as a software developer at Southern Research, supporting a group that provided free genetic testing to residents of his home state of Alabama. He is interested in the equitable and accurate clinical translation of human genetic research across populations.</p>
+    </div>
   </section>
 ```
 

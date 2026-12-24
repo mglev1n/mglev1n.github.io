@@ -135,6 +135,12 @@ section p + p { margin-top: 12px; }
 .pn { font-weight: 500; }
 .pr { color: var(--muted); font-size: 16px; }
 .person .aff { margin-top: 6px; }
+.person + .person { margin-top: 28px; }
+/* The bio sits under the name and titles, beside the photo; the photo spans both rows.
+   On phones the bio takes the full width instead (see the 600px rules below). */
+.person { grid-template-rows: auto 1fr; row-gap: 8px; }
+.person img { grid-row: 1 / span 2; }
+.bio { grid-column: 2; font-size: 17px; line-height: 1.5; }
 
 /* photo gallery (rendered only when gallery/ has images) */
 .gallery {
@@ -225,7 +231,9 @@ section p + p { margin-top: 12px; }
   .hdr nav { gap: 4px 16px; font-size: 15px; }  /* keeps all five links on one row at 390 px and wider */
   .hero .lede { font-size: 20px; }
   .person { grid-template-columns: 88px 1fr; gap: 16px; }
-  .person img { width: 88px; }
+  .person img { width: 88px; grid-row: 1; }
+  .person { row-gap: 12px; }
+  .bio { grid-column: 1 / -1; }
 
   /* Header in two rows: the wordmark on the first, the navigation on the second, 87px in
      all. (flex-basis: 100% makes the navigation as wide as the header, so it cannot sit
