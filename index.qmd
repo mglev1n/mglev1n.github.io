@@ -433,6 +433,7 @@ raw_html(
         <p class="pr">Principal Investigator</p>
         <p class="aff">Assistant Professor of Medicine and Genetics, University of Pennsylvania<br>Staff Cardiologist, Philadelphia VA Medical Center</p>
       </div>
+      <p class="bio">Michael is a cardiologist and physician-scientist who uses human genetics to understand, predict, and treat cardiovascular disease. His research combines large-scale genetic studies in biobanks with clinical trials to identify drug targets, improve risk prediction, and test whether treatments act in patients the way genetics predicts. He received his BA from the University of Pennsylvania and his MD from Rutgers New Jersey Medical School, then returned to Penn for residency in internal medicine, fellowship in cardiovascular medicine, and a master&rsquo;s degree in translational research.</p>
     </div>
     <div class="person">
       <img src="assets/matt-lollar.jpg" alt="Portrait of Matt Lollar, PhD">
@@ -440,7 +441,7 @@ raw_html(
         <p class="pn">Matt Lollar, PhD</p>
         <p class="pr">Bioinformatician</p>
       </div>
-      <p class="bio">Matt received his PhD in genetics from the University of Wisconsin&ndash;Madison in 2024, where he studied population genetics and evolutionary biology and developed methods to identify epistatic incompatibilities. He also holds bachelor&rsquo;s and master&rsquo;s degrees from the University of Alabama. Before joining the lab, he worked as a software developer at Southern Research, supporting a group that provided free genetic testing to residents of his home state of Alabama. He is interested in the equitable and accurate clinical translation of human genetic research across populations.</p>
+      <p class="bio">Matt received his PhD in genetics from the University of Wisconsin&ndash;Madison, where he studied population genetics and evolutionary biology and developed methods to identify epistatic incompatibilities. Before joining the lab, he was a software developer at Southern Research, supporting a group that provided free genetic testing to residents of his home state of Alabama. He is interested in the equitable and accurate clinical translation of human genetic research across populations.</p>
     </div>
   </section>
 ```
