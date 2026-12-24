@@ -433,7 +433,7 @@ raw_html(
         <p class="pr">Principal Investigator</p>
         <p class="aff">Assistant Professor of Medicine and Genetics, University of Pennsylvania<br>Staff Cardiologist, Philadelphia VA Medical Center</p>
       </div>
-      <p class="bio">Michael is a cardiologist and physician-scientist who uses human genetics to understand, predict, and treat cardiovascular disease. His research combines large-scale human genetic studies and deep phenotyping in biobanks with clinical trials to identify drug targets, improve risk prediction, and test whether treatments act in patients the way genetics predicts. He received his BA from the University of Pennsylvania and his MD from Rutgers New Jersey Medical School, then returned to Penn for residency in internal medicine, fellowship in cardiovascular medicine, and a master&rsquo;s degree in translational research.</p>
+      <p class="bio">Mike is a cardiologist and physician-scientist who uses human genetics to understand, predict, and treat cardiovascular disease. His research combines large-scale human genetic studies and deep phenotyping in biobanks with clinical trials to identify drug targets, improve risk prediction, and test whether treatments act in patients the way genetics predicts. He received his BA from the University of Pennsylvania and his MD from Rutgers New Jersey Medical School, then returned to Penn for residency in internal medicine, fellowship in cardiovascular medicine, and a master&rsquo;s degree in translational research.</p>
     </div>
     <div class="person">
       <img src="assets/matt-lollar.jpg" alt="Portrait of Matt Lollar, PhD">
