@@ -477,9 +477,9 @@ if (is.na(live_count)) {
   )
 }
 
-# The text gives a round number: the largest multiple of 50 below the count, so that
-# "more than" is always true (150 papers read "more than 100", 151 read "more than 150").
-n_round <- 50 * ((n_publications - 1) %/% 50)
+# The text gives a round number: the largest multiple of 25 below the count, so that
+# "more than" is always true (150 papers read "more than 125", 151 read "more than 150").
+n_round <- 25 * ((n_publications - 1) %/% 25)
 n_text <- if (n_round > 0) paste("more than", n_round) else n_publications
 raw_html(
   '  <section id="publications">\n    <h2>Publications</h2>\n',
